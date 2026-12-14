@@ -2,4 +2,4 @@
 
 Clickable prototype of Trustrider NG (simulated data, no real payments).
 
-Live: https://alphavest999.github.io/trustrider-ng/
+Live: https://solomonawusah.com/trustrider-ng/
